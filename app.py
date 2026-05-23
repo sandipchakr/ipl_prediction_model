@@ -265,7 +265,7 @@ def load_data():
 
 @st.cache_data
 def load_clusters():
-    return pd.read_csv("ipl_team_cluster.csv", encoding="latin1")
+    return pd.read_csv("ipl_team_clusters.csv", encoding="latin1")
 
 @st.cache_resource
 def load_model():
